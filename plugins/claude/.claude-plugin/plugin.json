@@ -1,6 +1,6 @@
 {
   "name": "protocol",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Review public service-business websites, check crawl signals, and compare marketing fundamentals using source-backed observations.",
   "author": {
     "name": "Protocol",
@@ -16,6 +16,6 @@
     "website",
     "seo"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://plugins.protocoltext.com/privacy"
 }
